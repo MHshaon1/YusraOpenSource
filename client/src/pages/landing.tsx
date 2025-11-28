@@ -83,8 +83,8 @@ export default function Landing() {
               <Sparkles className="h-4 w-4 text-white" />
             </div>
             <div>
-              <span className="font-semibold text-lg">Quantum Glass</span>
-              <p className="text-xs text-primary">Business Cloud</p>
+              <span className="font-semibold text-lg">Yusra</span>
+              <p className="text-xs text-primary">The EAY Engineering AI</p>
             </div>
           </div>
           <div className="flex items-center gap-2">
