@@ -1,47 +1,56 @@
-# Yusra AI - Dark Deep Professional Theme
+# Quantum Glass Business Cloud - Design Guidelines
 
-## Design Direction
-**Theme**: Dark deep professional with sophisticated glass morphism effects
-**Aesthetic**: Clean, modern business application with subtle neon accents
-**Primary Focus**: Clarity, usability, and professional appearance
+**App Name**: Quantum Glass Business Cloud
+**Tagline**: Alpha Generation
+**Theme**: Professional dark navy with cyan and orange accents
+**Aesthetic**: Premium business dashboard with glass morphism effects
 
 ---
 
 ## Color Palette
 
-### Core Colors
-- **Background**: Deep dark blue `hsl(240, 25%, 8%)`
-- **Cards/Surfaces**: Dark blue `hsl(240, 20%, 12%)`
-- **Foreground**: Bright white `hsl(210, 40%, 96%)`
-- **Border**: Subtle blue `hsl(240, 20%, 18%)`
+### Primary Colors
+| Element | Color | HSL |
+|---------|-------|-----|
+| Background | Deep Navy | 220° 35% 5% |
+| Card/Surface | Dark Blue | 220° 30% 10% |
+| Foreground | Bright White | 210° 40% 96% |
+| Border | Subtle Blue | 220° 25% 15% |
 
 ### Accent Colors
-- **Primary (Cyan)**: `hsl(180, 100%, 50%)` - Main actions, highlights
-- **Secondary (Purple)**: `hsl(270, 60%, 50%)` - Alternative actions
-- **Accent (Teal)**: `hsl(170, 100%, 45%)` - Supporting highlights
-- **Destructive**: `hsl(0, 84%, 60%)` - Danger/delete actions
+- **Primary (Cyan)**: `hsl(180, 100%, 50%)` - Main highlights, active states
+- **Secondary (Purple)**: `hsl(280, 70%, 50%)` - Alternative actions
+- **Accent (Teal)**: `hsl(175, 100%, 45%)` - Supporting highlights
+- **Destructive (Red)**: `hsl(0, 84%, 60%)` - Danger/delete
 
-### Text Colors
-- **Primary Text**: Bright white `hsl(210, 40%, 96%)`
-- **Secondary Text**: Soft gray `hsl(210, 15%, 70%)`
-- **Muted Text**: Subtle gray `hsl(215, 15%, 50%)`
+### Chart Colors
+- **Chart 1 (Cyan)**: `hsl(180, 100%, 50%)`
+- **Chart 2 (Orange)**: `hsl(35, 100%, 50%)`
+- **Chart 3 (Yellow)**: `hsl(55, 100%, 55%)`
+- **Chart 4 (Purple)**: `hsl(280, 70%, 50%)`
+- **Chart 5 (Blue)**: `hsl(200, 100%, 50%)`
 
 ---
 
 ## Typography
 
-### Fonts
-- **Headings (H1-H6)**: Rajdhani (300, 400, 500, 600, 700)
+### Font Families
+- **Display/Headings**: Rajdhani (300, 400, 500, 600, 700)
 - **Body Text**: Inter (300, 400, 500, 600, 700)
 - **Code/Data**: JetBrains Mono (400, 700)
 
-### Hierarchy
-- H1: 48px bold (section titles)
-- H2: 36px bold (subsection titles)
-- H3: 28px semibold (feature titles)
-- Body: 16px regular (default text)
-- Small: 14px regular (supporting text)
-- Caption: 12px regular (labels, hints)
+### Text Hierarchy
+- **H1**: 48px bold (main titles)
+- **H2**: 36px bold (section titles)
+- **H3**: 28px semibold (subsections)
+- **Body**: 16px regular (default)
+- **Small**: 14px regular (supporting)
+- **Caption**: 12px regular (labels)
+
+### Text Colors
+- **Primary**: Bright white (`hsl(210, 40%, 96%)`)
+- **Secondary**: Soft gray (`hsl(210, 15%, 75%)`)
+- **Muted**: Subtle gray (`hsl(215, 15%, 55%)`)
 
 ---
 
@@ -49,147 +58,151 @@
 
 ### Glass Morphism
 All major containers use glass effect:
-- Backdrop blur: 12px (xl)
-- Background: Semi-transparent dark card color (20-50% opacity)
-- Border: Subtle white/10% opacity
-- Smooth transitions on all states
+- **Backdrop Blur**: 12px (xl)
+- **Background**: Semi-transparent card color (20-50% opacity)
+- **Border**: Subtle white (5-10% opacity)
+- **Shadow**: Subtle elevation (0 4px 20px rgba(0,0,0,0.1))
+- **Hover State**: Enhanced blur, increased border opacity, cyan glow
 
-### Hover Effects
-- Scale up slightly (-2% translate Y)
-- Enhanced glow (cyan 0 0 30px at 20% opacity)
-- Increased shadow depth
-- 300ms smooth transition
+### Elevation & Shadows
+- **Subtle**: 0 1px 2px rgba(0,0,0,0.05)
+- **Medium**: 0 4px 6px rgba(0,0,0,0.1)
+- **Strong**: 0 10px 15px rgba(0,0,0,0.1)
+- **Extra**: 0 20px 25px rgba(0,0,0,0.1)
 
-### Neon Accents (Subtle)
-- Cyan glow on primary elements
-- Purple glow on secondary elements
-- Used sparingly for focus and active states
-- Text shadow: `0 0 20px rgba(0, 255, 255, 0.3)`
-
-### Gradient Accents
-- Primary-to-accent gradients for CTAs
-- Subtle background gradients (135deg dark blue variants)
-- Linear transitions for smooth appearance
-
----
-
-## Responsive Design
-
-### Breakpoints
-- **Mobile**: 0-640px (full-width, stacked layouts)
-- **Tablet**: 641-1024px (2-column grids, adjusted spacing)
-- **Desktop**: 1025px+ (multi-column layouts, full sidebar)
-
-### Touch Interactions
-- Active state: `scale-95` with brightness reduction
-- Smooth 100ms transitions
-- Larger touch targets (44px minimum)
-- No hover effects on touch devices
-
-### Layout Patterns
-- Sidebar: Responsive collapse on mobile
-- Grids: Single column on mobile, 2+ on desktop
-- Spacing: Scaled padding/gaps for device size
-- Floating elements: Fixed positioning preserved
+### Interactive Effects
+- **Hover**: -2% translate Y + enhanced shadow + border glow
+- **Active**: 95% scale + brightness reduction
+- **Focus**: Cyan glow ring
+- **Transition**: 300ms smooth ease-in-out
 
 ---
 
 ## Components
 
+### Metric Cards
+- Glass background with dark transparency
+- Large bold numbers (32-48px)
+- Supporting label (14px muted text)
+- Hover: enhanced glow, increased opacity
+- Used for: KPIs, financial metrics, summaries
+
+### Chart Containers
+- Glass panel with backdrop blur
+- Multi-series support (orange bars, cyan lines, etc.)
+- Legend with color-coded items
+- Responsive sizing
+
+### Navigation (Sidebar)
+- Dark background matching card color
+- Icons with 16×16px sizing
+- Active state: cyan highlight + left border
+- Hover: subtle elevation + background glow
+- Current page indicator: cyan color
+
 ### Buttons
-- **Primary**: Cyan background with dark text
-- **Secondary**: Purple background with dark text
-- **Outline**: Transparent border with text color
-- **Ghost**: Transparent, subtle hover effect
+- **Primary**: Cyan background, dark text
+- **Secondary**: Purple background, dark text
+- **Outline**: Transparent border with cyan/purple
+- **Ghost**: Transparent background, hover glow
 - **Sizes**: sm (8px), default (9px), lg (10px), icon (9×9px)
-- **Effects**: Active press animation, hover elevation
 
-### Cards
-- Glass morphism background
-- Subtle border (white/5-10%)
-- Enhanced hover state with increased blur
-- Rounded corners: 8px
-
-### Forms
-- Dark input backgrounds
+### Forms & Inputs
+- Dark input backgrounds (`--input`)
 - Cyan focus ring
-- Label above input pattern
-- Error states in red
-- Success states in green
-
-### Navigation
-- Sidebar with responsive collapse
-- Active indicator: left border + highlight
-- Hover: subtle elevation effect
-- Current page: cyan glow
+- Label above pattern
+- Error states in red, success in green
 
 ---
 
-## Animation & Interaction
+## Layout & Spacing
+
+### Grid System
+- **Sidebar**: Responsive collapse
+- **Content**: 2-3 column grid on desktop, single column on mobile
+- **Cards**: Consistent 16px gap between items
+- **Padding**: 16-24px inside containers
+
+### Responsive Breakpoints
+- **Mobile**: 0-640px (full-width stacked)
+- **Tablet**: 641-1024px (2-column layouts)
+- **Desktop**: 1025px+ (multi-column, full sidebar)
+
+### Spacing Scale
+- **Extra Small**: 4px
+- **Small**: 8px
+- **Medium**: 12px
+- **Large**: 16px
+- **Extra Large**: 24px
+- **Huge**: 32px
+
+---
+
+## Animations & Interactions
 
 ### Transitions
-- Default duration: 300ms
-- Easing: ease-in-out
-- Scale animations: 200ms
-- Color changes: 300ms
+- **Default Duration**: 300ms
+- **Easing**: ease-in-out
+- **Scale Animations**: 200ms
+- **Color Changes**: 300ms
+
+### Touch Interactions
+- **Active State**: Immediate visual feedback
+- **Press Animation**: 95% scale + brightness reduction
+- **Release**: Smooth return to normal
+- **No Hover**: Touch devices skip hover effects
 
 ### Animations
-- Fade in/out: 300ms
-- Slide animations: 300ms
-- Glow pulse: 2s infinite
-- Loading spinner: continuous
-
-### Touch Feedback
-- Active state: immediate visual feedback
-- Press animation: 95% scale
-- Release: smooth return to normal
-- No delay on touch devices
+- **Fade**: 300ms opacity change
+- **Slide**: 300ms position change
+- **Scale**: 200ms size change
+- **Glow**: 2s infinite pulse
 
 ---
 
 ## Accessibility
 
-- **Focus Indicators**: Cyan glow ring
+- **Focus Indicators**: Cyan glow ring on interactive elements
 - **Contrast**: Minimum 4.5:1 on all text
 - **Keyboard Navigation**: Full support with visible indicators
 - **ARIA Labels**: All icon buttons labeled
 - **Screen Readers**: Semantic HTML with proper roles
-- **Touch**: 44px minimum target size
-- **Color**: Not sole indicator - use icons and text
+- **Touch Targets**: 44px minimum for touch devices
+- **Color**: Not sole indicator - use icons and text combined
 
 ---
 
 ## Implementation Rules
 
-1. **Always use semantic color variables** - Don't hardcode colors
-2. **Glass morphism on all containers** - Creates visual consistency
-3. **Subtle effects only** - No overwhelming animations
-4. **Dark theme only** - One consistent appearance
-5. **Responsive by default** - Mobile-first approach
+1. **Use semantic color variables** - Never hardcode colors
+2. **Glass morphism on containers** - Creates consistency
+3. **Cyan for primary actions** - Clear visual hierarchy
+4. **Orange/yellow for charts** - Data visualization clarity
+5. **Dark theme only** - One consistent appearance
 6. **Smooth transitions** - 200-300ms on all interactions
-7. **High contrast** - Ensure readability always
-8. **Consistent spacing** - Use 4px grid system
-9. **Touch-friendly** - Test on mobile devices
-10. **Performance-first** - Minimize repaints and reflows
+7. **High contrast text** - Ensure readability always
+8. **Responsive by default** - Mobile-first approach
+9. **Touch-friendly** - 44px minimum targets
+10. **Performance-first** - Minimize repaints
 
 ---
 
-## Do's and Don'ts
+## Design System Do's & Don'ts
 
 ### Do:
 - Use glass panels for major sections
 - Apply subtle glows on interactive elements
 - Implement smooth hover transitions
-- Ensure responsive layouts
-- Use semantic HTML
-- Test on multiple devices
+- Test on multiple device sizes
+- Use semantic HTML structure
 - Maintain dark theme consistency
+- Ensure high color contrast
 
 ### Don't:
-- Use bright neon colors (cyan only for accents)
+- Use bright neon colors (cyan/orange only for accents)
 - Create jarring animations
-- Forget accessibility requirements
+- Skip accessibility requirements
 - Hard-code color values
-- Skip mobile optimization
+- Forget mobile optimization
 - Add unnecessary visual effects
-- Use light backgrounds or light mode
+- Use light theme or light mode variants

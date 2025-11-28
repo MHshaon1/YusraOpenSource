@@ -2,83 +2,83 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Dark Deep Professional Theme */
+/* Quantum Glass Business Cloud - Professional Dark Theme */
 :root {
-  /* Deep dark background */
-  --background: 240 25% 8%;
+  /* Deep Navy Background */
+  --background: 220 35% 5%;
   --foreground: 210 40% 96%;
   
-  /* Surfaces */
-  --card: 240 20% 12%;
+  /* Card Surfaces */
+  --card: 220 30% 10%;
   --card-foreground: 210 40% 96%;
-  --card-border: 240 20% 18%;
+  --card-border: 220 25% 15%;
   
-  --sidebar: 240 20% 11%;
+  --sidebar: 220 30% 8%;
   --sidebar-foreground: 210 40% 96%;
-  --sidebar-border: 240 20% 17%;
+  --sidebar-border: 220 25% 12%;
   
-  /* Primary: Bright cyan accent */
+  /* Primary: Bright Cyan */
   --primary: 180 100% 50%;
-  --primary-foreground: 240 25% 8%;
+  --primary-foreground: 220 35% 5%;
   
-  /* Secondary: Soft purple */
-  --secondary: 270 60% 50%;
-  --secondary-foreground: 240 25% 8%;
+  /* Secondary: Purple */
+  --secondary: 280 70% 50%;
+  --secondary-foreground: 220 35% 5%;
   
   /* Accent: Teal */
-  --accent: 170 100% 45%;
-  --accent-foreground: 240 25% 8%;
+  --accent: 175 100% 45%;
+  --accent-foreground: 220 35% 5%;
   
-  /* Destructive: Soft red */
+  /* Destructive: Red */
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
   
-  /* Muted: Subtle gray */
-  --muted: 215 15% 50%;
-  --muted-foreground: 210 15% 70%;
+  /* Muted */
+  --muted: 215 15% 55%;
+  --muted-foreground: 210 15% 75%;
   
   /* Input */
-  --input: 240 20% 15%;
+  --input: 220 25% 12%;
   
-  /* Ring/Focus */
+  /* Ring */
   --ring: 180 100% 50%;
   
-  /* Chart colors */
+  /* Chart Colors - Cyan, Orange, Yellow, Purple, Blue */
   --chart-1: 180 100% 50%;
-  --chart-2: 270 70% 50%;
-  --chart-3: 170 100% 45%;
-  --chart-4: 40 100% 55%;
-  --chart-5: 20 100% 60%;
+  --chart-2: 35 100% 50%;
+  --chart-3: 55 100% 55%;
+  --chart-4: 280 70% 50%;
+  --chart-5: 200 100% 50%;
   
   --sidebar-primary: 180 100% 50%;
-  --sidebar-primary-foreground: 240 25% 8%;
-  --sidebar-accent: 170 100% 45%;
-  --sidebar-accent-foreground: 240 25% 8%;
+  --sidebar-primary-foreground: 220 35% 5%;
+  --sidebar-accent: 175 100% 45%;
+  --sidebar-accent-foreground: 220 35% 5%;
   --sidebar-ring: 180 100% 50%;
   
-  --popover: 240 20% 12%;
+  --popover: 220 30% 10%;
   --popover-foreground: 210 40% 96%;
-  --popover-border: 240 20% 18%;
+  --popover-border: 220 25% 15%;
   
-  /* Elevate system for interactions */
+  /* Interaction System */
   --button-outline: rgba(255,255,255, .10);
   --badge-outline: rgba(255,255,255, .05);
   --opaque-button-border-intensity: 8;
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .10);
   
-  /* Fonts */
+  /* Typography */
   --font-sans: Inter, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: JetBrains Mono, monospace;
   --font-display: Rajdhani, sans-serif;
   
-  /* Spacing & Radius */
+  /* Spacing */
   --radius: 0.5rem;
   --tracking-normal: 0em;
   --spacing: 0.25rem;
   
-  /* Shadows - subtle in dark theme */
+  /* Shadows */
   --shadow-2xs: 0 1px 0 0 rgb(0 0 0 / 0.05);
   --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05), 0 1px 3px 0 rgb(0 0 0 / 0.1);
@@ -105,8 +105,7 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    /* Subtle gradient backdrop */
-    background: linear-gradient(135deg, hsl(240, 25%, 8%) 0%, hsl(220, 30%, 10%) 50%, hsl(240, 25%, 8%) 100%);
+    background: linear-gradient(135deg, hsl(220, 35%, 5%) 0%, hsl(210, 40%, 7%) 50%, hsl(220, 35%, 5%) 100%);
     background-attachment: fixed;
   }
 
@@ -115,9 +114,8 @@
   }
 }
 
-/* Glass Morphism & Effects */
+/* Glass Morphism Effects */
 @layer components {
-  /* Glass panel effect */
   .glass-panel {
     @apply bg-card/30 backdrop-blur-xl border border-white/10 rounded-lg;
     transition: all 0.3s ease;
@@ -128,7 +126,6 @@
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
   }
 
-  /* Glass card - lighter variant */
   .glass-card {
     @apply bg-card/20 backdrop-blur-lg border border-white/5 rounded-lg;
     transition: all 0.3s ease;
@@ -139,18 +136,7 @@
     box-shadow: 0 4px 20px rgba(0, 255, 255, 0.08);
   }
 
-  /* Neon glow text effects */
-  .neon-glow {
-    color: hsl(var(--primary));
-    text-shadow: 0 0 20px rgba(0, 255, 255, 0.3), 0 0 40px rgba(0, 255, 255, 0.1);
-  }
-
-  .neon-glow-purple {
-    color: hsl(var(--secondary));
-    text-shadow: 0 0 20px rgba(100, 50, 255, 0.3), 0 0 40px rgba(100, 50, 255, 0.1);
-  }
-
-  /* Gradient backgrounds */
+  /* Gradient utilities */
   .gradient-primary {
     @apply bg-gradient-to-r from-primary via-accent to-primary;
   }
@@ -159,34 +145,21 @@
     @apply bg-gradient-to-br from-secondary via-accent to-primary;
   }
 
-  /* Touch animation states */
-  @media (hover: none) and (pointer: coarse) {
-    .touch-active:active {
-      @apply scale-95 brightness-90;
-    }
+  /* Metric card styling */
+  .metric-card {
+    @apply glass-card px-6 py-4;
   }
 
-  /* Hover states */
-  @media (hover: hover) and (pointer: fine) {
-    .hover-elevate:hover {
-      @apply -translate-y-1 shadow-lg;
-      transition: all 0.2s ease;
-    }
+  .metric-value {
+    @apply text-3xl md:text-4xl font-bold text-foreground;
+  }
 
-    .hover-glow:hover {
-      box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
-    }
+  .metric-label {
+    @apply text-sm text-muted-foreground font-medium;
   }
 }
 
 @layer utilities {
-  /* Responsive touch feedback */
-  .active-press {
-    @apply active:scale-95 active:brightness-75;
-    transition: all 0.1s ease;
-  }
-
-  /* Glass morphism utilities */
   .glass {
     @apply backdrop-blur-md bg-white/5 border border-white/10;
   }
@@ -195,44 +168,35 @@
     @apply backdrop-blur-xl bg-white/10 border border-white/20;
   }
 
-  /* Neon border utilities */
-  .border-neon-cyan {
-    @apply border-primary;
-    box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.1);
+  .active-press {
+    @apply active:scale-95 active:brightness-75;
+    transition: all 0.1s ease;
   }
 
-  .border-neon-purple {
-    @apply border-secondary;
-    box-shadow: inset 0 0 10px rgba(100, 50, 255, 0.1);
-  }
-
-  /* Gradient text */
-  .text-gradient {
-    @apply bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent;
-  }
-
-  /* Animation utilities */
-  .animate-glow {
-    animation: glow 2s ease-in-out infinite;
-  }
-
-  @keyframes glow {
-    0%, 100% {
-      text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
-    }
-    50% {
-      text-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
-    }
-  }
-
-  /* Smooth transition utility */
+  /* Smooth transitions */
   .transition-smooth {
     @apply transition-all duration-300 ease-in-out;
   }
 
-  /* Dark mode only - hide light mode elements */
-  .light {
-    @apply hidden;
+  /* Responsive classes */
+  @media (hover: hover) and (pointer: fine) {
+    .hover-elevate {
+      transition: all 0.2s ease;
+    }
+
+    .hover-elevate:hover {
+      @apply -translate-y-1 shadow-lg;
+    }
+
+    .hover-glow:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    }
+  }
+
+  @media (hover: none) and (pointer: coarse) {
+    .touch-active:active {
+      @apply scale-95 brightness-90;
+    }
   }
 
   input[type="search"]::-webkit-search-cancel-button {

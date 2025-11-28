@@ -82,7 +82,10 @@ export default function Landing() {
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-blue-600 flex items-center justify-center">
               <Sparkles className="h-4 w-4 text-white" />
             </div>
-            <span className="font-semibold text-lg">Yusra AI</span>
+            <div>
+              <span className="font-semibold text-lg">Quantum Glass</span>
+              <p className="text-xs text-primary">Business Cloud</p>
+            </div>
           </div>
           <div className="flex items-center gap-2">
             <ThemeToggle />
@@ -99,16 +102,16 @@ export default function Landing() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl" />
           <div className="container mx-auto px-4 py-24 md:py-32 relative">
             <div className="max-w-4xl mx-auto text-center">
+              <div className="mb-4">
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-2">
+                  Quantum Glass Business Cloud
+                </h1>
+                <p className="text-2xl md:text-3xl text-primary font-semibold">Alpha Generation</p>
+              </div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
                 <Shield className="h-3.5 w-3.5" />
                 100% Open Source & Free Forever
               </div>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-                Your Intelligent
-                <span className="bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent">
-                  {" "}Business Assistant
-                </span>
-              </h1>
               <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
                 Yusra AI is a 100% offline-capable AI assistant that helps you
                 with strategic planning, data analysis, and business decisions.
