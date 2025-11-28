@@ -86,6 +86,7 @@ export default {
         sans: ["Inter", "var(--font-sans)", "system-ui", "sans-serif"],
         serif: ["var(--font-serif)"],
         mono: ["JetBrains Mono", "var(--font-mono)", "monospace"],
+        display: ["Rajdhani", "var(--font-display)", "system-ui", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {
@@ -121,6 +122,10 @@ export default {
           "0%, 100%": { opacity: "0.4" },
           "50%": { opacity: "1" },
         },
+        "neon-glow": {
+          "0%, 100%": { textShadow: "0 0 10px rgba(0,255,255,0.5)" },
+          "50%": { textShadow: "0 0 20px rgba(0,255,255,0.8)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -131,6 +136,7 @@ export default {
         "slide-in-right": "slide-in-right 0.3s ease-out forwards",
         "slide-in-left": "slide-in-left 0.3s ease-out forwards",
         "thinking": "thinking 1.5s ease-in-out infinite",
+        "neon-glow": "neon-glow 2s ease-in-out infinite",
       },
     },
   },
