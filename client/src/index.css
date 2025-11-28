@@ -2,75 +2,70 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Yusra AI - Dark Deep Purple Theme with Neon Effects */
+/* Solarized Dark Theme */
 :root {
-  /* Deep Purple Background */
-  --background: 270 30% 8%;
-  --foreground: 280 20% 96%;
+  /* Solarized Dark Base */
+  --background: 192 100% 11%;
+  --foreground: 192 13% 52%;
   
-  /* Card Surfaces - Dark Purple */
-  --card: 270 25% 12%;
-  --card-foreground: 280 20% 96%;
-  --card-border: 270 80% 60%;
+  /* Card Surfaces */
+  --card: 192 100% 14%;
+  --card-foreground: 192 13% 52%;
+  --card-border: 192 17% 24%;
   
-  --sidebar: 270 25% 10%;
-  --sidebar-foreground: 280 20% 96%;
-  --sidebar-border: 270 75% 55%;
+  --sidebar: 192 100% 12%;
+  --sidebar-foreground: 192 13% 52%;
+  --sidebar-border: 192 17% 22%;
   
-  /* Primary: Electric Neon Cyan */
-  --primary: 180 100% 50%;
-  --primary-foreground: 270 30% 8%;
+  /* Primary: Solarized Blue */
+  --primary: 205 100% 41%;
+  --primary-foreground: 192 100% 11%;
   
-  /* Secondary: Neon Magenta */
-  --secondary: 290 95% 60%;
-  --secondary-foreground: 270 30% 8%;
+  /* Secondary: Solarized Cyan */
+  --secondary: 175 74% 36%;
+  --secondary-foreground: 192 100% 11%;
   
-  /* Accent: Neon Purple */
-  --accent: 270 90% 60%;
-  --accent-foreground: 270 30% 8%;
+  /* Accent: Solarized Green */
+  --accent: 68 100% 33%;
+  --accent-foreground: 192 100% 11%;
   
-  /* Destructive: Neon Red */
-  --destructive: 0 100% 55%;
+  /* Destructive: Solarized Red */
+  --destructive: 1 80% 46%;
   --destructive-foreground: 0 0% 100%;
   
-  /* Muted */
-  --muted: 270 20% 55%;
-  --muted-foreground: 280 15% 75%;
+  /* Muted - Solarized Base01 */
+  --muted: 192 15% 35%;
+  --muted-foreground: 192 13% 52%;
   
   /* Input */
-  --input: 270 25% 15%;
+  --input: 192 100% 14%;
   
-  /* Ring - Neon Glow */
-  --ring: 180 100% 50%;
+  /* Ring - Solarized Blue */
+  --ring: 205 100% 41%;
   
-  /* Chart Colors - Neon spectrum */
-  --chart-1: 180 100% 50%;
-  --chart-2: 290 95% 60%;
-  --chart-3: 340 100% 60%;
-  --chart-4: 270 90% 60%;
-  --chart-5: 200 100% 50%;
+  /* Chart Colors - Solarized spectrum */
+  --chart-1: 205 100% 41%;
+  --chart-2: 14 86% 38%;
+  --chart-3: 41 100% 48%;
+  --chart-4: 268 100% 38%;
+  --chart-5: 175 74% 36%;
   
-  --sidebar-primary: 180 100% 50%;
-  --sidebar-primary-foreground: 270 30% 8%;
-  --sidebar-accent: 290 95% 60%;
-  --sidebar-accent-foreground: 270 30% 8%;
-  --sidebar-ring: 180 100% 50%;
+  --sidebar-primary: 205 100% 41%;
+  --sidebar-primary-foreground: 192 100% 11%;
+  --sidebar-accent: 175 74% 36%;
+  --sidebar-accent-foreground: 192 100% 11%;
+  --sidebar-ring: 205 100% 41%;
   
-  --popover: 270 25% 12%;
-  --popover-foreground: 280 20% 96%;
-  --popover-border: 270 80% 60%;
-  
-  /* Neon Effects */
-  --neon-cyan: rgba(0, 255, 255, 0.8);
-  --neon-magenta: rgba(255, 0, 255, 0.8);
-  --neon-purple: rgba(200, 100, 255, 0.8);
+  --popover: 192 100% 14%;
+  --popover-foreground: 192 13% 52%;
+  --popover-border: 192 17% 24%;
   
   /* Interaction System */
-  --button-outline: rgba(255, 255, 255, 0.10);
-  --badge-outline: rgba(255, 255, 255, 0.05);
-  --opaque-button-border-intensity: 8;
-  --elevate-1: rgba(255, 255, 255, 0.04);
-  --elevate-2: rgba(255, 255, 255, 0.10);
+  --button-outline: rgba(255, 255, 255, 0.08);
+  --badge-outline: rgba(255, 255, 255, 0.04);
+  --opaque-button-border-intensity: 6;
+  --elevate-1: rgba(255, 255, 255, 0.03);
+  --elevate-2: rgba(255, 255, 255, 0.08);
   
   /* Typography */
   --font-sans: Inter, sans-serif;
@@ -110,7 +105,7 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    background: linear-gradient(135deg, hsl(270, 30%, 8%) 0%, hsl(280, 35%, 10%) 50%, hsl(270, 30%, 8%) 100%);
+    background: linear-gradient(135deg, hsl(192, 100%, 11%) 0%, hsl(192, 100%, 12%) 50%, hsl(192, 100%, 11%) 100%);
     background-attachment: fixed;
   }
 
@@ -119,40 +114,59 @@
   }
 }
 
-/* Glass Morphism Effects */
+/* Glass Morphism Effects - Solarized */
 @layer components {
   .glass-panel {
-    @apply bg-card/30 backdrop-blur-xl border border-white/10 rounded-lg;
-    background: rgba(45, 20, 85, 0.4);
-    border: 1px solid rgba(0, 255, 255, 0.2);
+    @apply bg-card/40 backdrop-blur-xl border rounded-lg;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     transition: all 0.3s ease;
   }
 
   .glass-panel:hover {
-    @apply bg-card/50 border-white/15;
-    border: 1px solid rgba(0, 255, 255, 0.4);
-    box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+    @apply bg-card/60;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 12px rgba(38, 139, 210, 0.1);
   }
 
-  .glass-button {
-    @apply bg-gradient-to-br from-purple-900/60 to-blue-900/60 backdrop-blur-lg border border-neon-cyan/40 rounded-lg text-white font-semibold py-2 px-4 transition-all duration-300;
-    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  .card-neon {
+    @apply bg-card/50 backdrop-blur-sm border rounded-lg;
+    border: 1px solid hsl(192, 17%, 24%);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .glass-button:hover {
-    background: linear-gradient(to bottom right, rgba(108, 92, 231, 0.8), rgba(59, 130, 246, 0.8));
-    border: 1px solid rgba(0, 255, 255, 0.8);
-    box-shadow: 0 0 30px rgba(0, 255, 255, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  .card-neon:hover {
+    border: 1px solid hsl(205, 100%, 41%);
+    box-shadow: 0 4px 12px rgba(38, 139, 210, 0.15);
   }
 
-  .neon-border {
-    @apply border-2;
-    border-color: hsl(180, 100%, 50%);
-    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5), inset 0 0 10px rgba(0, 255, 255, 0.1);
+  .sidebar-neon {
+    @apply border-r;
+    border-color: hsl(192, 17%, 22%);
   }
 
-  .neon-border:hover {
-    box-shadow: 0 0 20px rgba(0, 255, 255, 0.8), inset 0 0 20px rgba(0, 255, 255, 0.2);
+  .sidebar-neon:hover {
+    border-color: hsl(205, 100%, 41%);
+  }
+
+  .btn-neon-primary {
+    @apply bg-gradient-to-br from-blue-700 to-blue-900 hover:from-blue-600 hover:to-blue-800 text-white font-semibold border rounded-lg transition-all duration-300;
+    border: 1px solid rgba(38, 139, 210, 0.4);
+    box-shadow: 0 0 8px rgba(38, 139, 210, 0.2);
+  }
+
+  .btn-neon-primary:hover {
+    box-shadow: 0 0 16px rgba(38, 139, 210, 0.4);
+  }
+
+  .btn-neon-secondary {
+    @apply bg-gradient-to-br from-cyan-700 to-cyan-900 hover:from-cyan-600 hover:to-cyan-800 text-white font-semibold border rounded-lg transition-all duration-300;
+    border: 1px solid rgba(42, 161, 152, 0.4);
+    box-shadow: 0 0 8px rgba(42, 161, 152, 0.2);
+  }
+
+  .btn-neon-secondary:hover {
+    box-shadow: 0 0 16px rgba(42, 161, 152, 0.4);
   }
 
   .neon-glow {
@@ -161,62 +175,10 @@
 
   @keyframes neon-flicker {
     0%, 100% {
-      text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+      text-shadow: 0 0 8px rgba(38, 139, 210, 0.3);
     }
     50% {
-      text-shadow: 0 0 20px rgba(0, 255, 255, 0.8), 0 0 30px rgba(200, 100, 255, 0.5);
-    }
-  }
-
-  .card-neon {
-    @apply bg-gradient-to-br from-purple-900/40 to-blue-900/20 backdrop-blur-md border rounded-lg;
-    border: 2px solid rgba(0, 255, 255, 0.3);
-    box-shadow: 0 0 20px rgba(0, 255, 255, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.05);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .card-neon:hover {
-    border: 2px solid rgba(0, 255, 255, 0.6);
-    box-shadow: 0 0 30px rgba(0, 255, 255, 0.3), 0 0 60px rgba(200, 100, 255, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-  }
-
-  .sidebar-neon {
-    @apply border-r;
-    border-color: rgba(0, 255, 255, 0.2);
-  }
-
-  .sidebar-neon:hover {
-    border-color: rgba(0, 255, 255, 0.5);
-  }
-
-  .btn-neon-primary {
-    @apply bg-gradient-to-br from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold border border-cyan-400/50 rounded-lg transition-all duration-300;
-    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
-  }
-
-  .btn-neon-primary:hover {
-    box-shadow: 0 0 25px rgba(0, 255, 255, 0.6), 0 0 40px rgba(0, 255, 255, 0.3);
-  }
-
-  .btn-neon-secondary {
-    @apply bg-gradient-to-br from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white font-semibold border border-purple-400/50 rounded-lg transition-all duration-300;
-    box-shadow: 0 0 15px rgba(200, 100, 255, 0.3);
-  }
-
-  .btn-neon-secondary:hover {
-    box-shadow: 0 0 25px rgba(200, 100, 255, 0.6), 0 0 40px rgba(255, 0, 255, 0.2);
-  }
-
-  .pulse-neon {
-    animation: pulse-neon 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-  }
-
-  @keyframes pulse-neon {
-    0%, 100% {
-      opacity: 0.6;
-    }
-    50% {
-      opacity: 1;
+      text-shadow: 0 0 16px rgba(38, 139, 210, 0.5);
     }
   }
 }
@@ -224,12 +186,14 @@
 /* Input fields with glass effect */
 @layer base {
   input, textarea, select {
-    @apply bg-background/50 backdrop-blur-sm border border-white/10 rounded-lg;
+    @apply bg-background/60 backdrop-blur-sm border rounded-lg;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     transition: all 0.3s ease;
   }
 
   input:focus, textarea:focus, select:focus {
-    @apply border-cyan-400/50 outline-none;
-    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+    border: 1px solid rgba(38, 139, 210, 0.5);
+    outline: none;
+    box-shadow: 0 0 12px rgba(38, 139, 210, 0.2);
   }
 }

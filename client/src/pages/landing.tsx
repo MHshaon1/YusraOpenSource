@@ -49,9 +49,9 @@ export default function Landing() {
     },
     {
       icon: Zap,
-      title: "Zero Cost",
+      title: "High Performance",
       description:
-        "Completely free forever. No API keys, no subscriptions, no hidden fees.",
+        "Lightning-fast processing with optimized inference and minimal latency.",
     },
   ];
 
@@ -112,12 +112,12 @@ export default function Landing() {
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
                 <Shield className="h-3.5 w-3.5" />
-                100% Open Source & Free Forever
+                Offline-Capable AI Assistant
               </div>
               <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-                Yusra AI is a 100% offline-capable AI assistant that helps you
+                Yusra AI is an intelligent business assistant that helps you
                 with strategic planning, data analysis, and business decisions.
-                Completely private, completely free.
+                Fully private with complete local control.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link href="/chat">

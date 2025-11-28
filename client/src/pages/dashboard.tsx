@@ -57,9 +57,9 @@ export default function Dashboard() {
     <div className="flex flex-col h-full gap-6 p-6 overflow-auto">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <img src={logoUrl} alt="Yusra AI" className="h-16 w-16 rounded-lg object-cover" />
+          <img src={logoUrl} alt="Yusra AI" className="h-20 w-20 rounded-lg object-cover shadow-lg" />
           <div>
-            <h1 className="text-3xl font-bold">Yusra AI Dashboard</h1>
+            <h1 className="text-3xl font-bold">Dashboard</h1>
             <p className="text-muted-foreground text-sm">Real-time analytics and insights</p>
           </div>
         </div>
