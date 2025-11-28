@@ -2,74 +2,70 @@
 @tailwind components;
 @tailwind utilities;
 
-/* QUANTUM CUBE - Cyberpunk Dark Theme */
+/* Dark Deep Professional Theme */
 :root {
-  /* Neon Cyberpunk Colors */
-  --button-outline: rgba(0,255,255, .15);
-  --badge-outline: rgba(0,255,255, .08);
-  --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(0,255,255, .05);
-  --elevate-2: rgba(0,255,255, .12);
+  /* Deep dark background */
+  --background: 240 25% 8%;
+  --foreground: 210 40% 96%;
   
-  /* Deep Space Background */
-  --background: 240 30% 8%;
-  --foreground: 210 40% 98%;
+  /* Surfaces */
+  --card: 240 20% 12%;
+  --card-foreground: 210 40% 96%;
+  --card-border: 240 20% 18%;
   
-  /* Borders & Surfaces */
-  --border: 240 25% 25%;
-  --card: 240 25% 13%;
-  --card-foreground: 210 40% 98%;
-  --card-border: 240 25% 20%;
+  --sidebar: 240 20% 11%;
+  --sidebar-foreground: 210 40% 96%;
+  --sidebar-border: 240 20% 17%;
   
-  /* Sidebar */
-  --sidebar: 240 25% 13%;
-  --sidebar-foreground: 210 40% 98%;
-  --sidebar-border: 240 25% 20%;
-  
-  /* Primary: Neon Cyan */
+  /* Primary: Bright cyan accent */
   --primary: 180 100% 50%;
-  --primary-foreground: 240 30% 8%;
+  --primary-foreground: 240 25% 8%;
   
-  /* Secondary: Neon Purple */
-  --secondary: 300 100% 50%;
-  --secondary-foreground: 240 30% 8%;
+  /* Secondary: Soft purple */
+  --secondary: 270 60% 50%;
+  --secondary-foreground: 240 25% 8%;
   
-  /* Accent: Neon Green */
-  --accent: 150 100% 50%;
-  --accent-foreground: 240 30% 8%;
+  /* Accent: Teal */
+  --accent: 170 100% 45%;
+  --accent-foreground: 240 25% 8%;
   
-  /* Destructive: Bright Red */
-  --destructive: 0 100% 60%;
-  --destructive-foreground: 240 30% 8%;
+  /* Destructive: Soft red */
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
   
-  /* Muted: Medium Gray */
-  --muted: 215 20% 65%;
-  --muted-foreground: 215 20% 65%;
+  /* Muted: Subtle gray */
+  --muted: 215 15% 50%;
+  --muted-foreground: 210 15% 70%;
   
   /* Input */
-  --input: 240 25% 15%;
+  --input: 240 20% 15%;
   
-  /* Ring/Focus: Cyan */
+  /* Ring/Focus */
   --ring: 180 100% 50%;
   
-  /* Chart Colors: Neon Variants */
+  /* Chart colors */
   --chart-1: 180 100% 50%;
-  --chart-2: 300 100% 50%;
-  --chart-3: 150 100% 50%;
-  --chart-4: 60 100% 50%;
-  --chart-5: 35 100% 50%;
+  --chart-2: 270 70% 50%;
+  --chart-3: 170 100% 45%;
+  --chart-4: 40 100% 55%;
+  --chart-5: 20 100% 60%;
   
-  /* Sidebar Specific */
   --sidebar-primary: 180 100% 50%;
-  --sidebar-primary-foreground: 240 30% 8%;
-  --sidebar-accent: 150 100% 50%;
-  --sidebar-accent-foreground: 240 30% 8%;
+  --sidebar-primary-foreground: 240 25% 8%;
+  --sidebar-accent: 170 100% 45%;
+  --sidebar-accent-foreground: 240 25% 8%;
   --sidebar-ring: 180 100% 50%;
   
-  /* Popover */
-  --popover: 240 25% 13%;
-  --popover-foreground: 210 40% 98%;
-  --popover-border: 240 25% 20%;
+  --popover: 240 20% 12%;
+  --popover-foreground: 210 40% 96%;
+  --popover-border: 240 20% 18%;
+  
+  /* Elevate system for interactions */
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 8;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .10);
   
   /* Fonts */
   --font-sans: Inter, sans-serif;
@@ -77,22 +73,21 @@
   --font-mono: JetBrains Mono, monospace;
   --font-display: Rajdhani, sans-serif;
   
-  /* Radius */
+  /* Spacing & Radius */
   --radius: 0.5rem;
-  
-  /* Minimal Shadows */
-  --shadow-2xs: 0px 0px 0px rgba(0,0,0,0);
-  --shadow-xs: 0px 0px 0px rgba(0,0,0,0);
-  --shadow-sm: 0px 0px 0px rgba(0,0,0,0);
-  --shadow: 0px 0px 0px rgba(0,0,0,0);
-  --shadow-md: 0px 0px 0px rgba(0,0,0,0);
-  --shadow-lg: 0px 0px 0px rgba(0,0,0,0);
-  --shadow-xl: 0px 0px 0px rgba(0,0,0,0);
-  --shadow-2xl: 0px 0px 0px rgba(0,0,0,0);
-  
   --tracking-normal: 0em;
   --spacing: 0.25rem;
-
+  
+  /* Shadows - subtle in dark theme */
+  --shadow-2xs: 0 1px 0 0 rgb(0 0 0 / 0.05);
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05), 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  
   /* Border calculations */
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
@@ -110,10 +105,8 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    background: radial-gradient(circle at 30% 50%, rgba(0, 200, 255, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 70% 50%, rgba(255, 0, 255, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 50% 100%, rgba(0, 255, 127, 0.05) 0%, transparent 50%),
-                hsl(var(--background));
+    /* Subtle gradient backdrop */
+    background: linear-gradient(135deg, hsl(240, 25%, 8%) 0%, hsl(220, 30%, 10%) 50%, hsl(240, 25%, 8%) 100%);
     background-attachment: fixed;
   }
 
@@ -122,64 +115,126 @@
   }
 }
 
-/* Glass Morphism & Neon Effects */
+/* Glass Morphism & Effects */
 @layer components {
+  /* Glass panel effect */
   .glass-panel {
-    @apply backdrop-blur-md bg-card/50 border border-white/10 rounded-lg;
-    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    @apply bg-card/30 backdrop-blur-xl border border-white/10 rounded-lg;
+    transition: all 0.3s ease;
   }
 
+  .glass-panel:hover {
+    @apply bg-card/50 border-white/15;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Glass card - lighter variant */
   .glass-card {
-    @apply backdrop-blur-sm bg-card/40 border border-white/5 rounded-lg transition-all duration-300;
-    &:hover {
-      @apply border-primary/30 bg-card/60;
-      box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
-    }
+    @apply bg-card/20 backdrop-blur-lg border border-white/5 rounded-lg;
+    transition: all 0.3s ease;
   }
 
-  .neon-text-cyan {
-    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+  .glass-card:hover {
+    @apply bg-card/40 border-primary/30;
+    box-shadow: 0 4px 20px rgba(0, 255, 255, 0.08);
   }
 
-  .neon-text-purple {
-    text-shadow: 0 0 10px rgba(255, 0, 255, 0.5);
-  }
-
-  .neon-text-green {
-    text-shadow: 0 0 10px rgba(0, 255, 127, 0.5);
-  }
-
-  .neon-border-cyan {
-    border-color: hsl(180, 100%, 50%);
-    box-shadow: 0 0 5px rgba(0, 255, 255, 0.3), inset 0 0 5px rgba(0, 255, 255, 0.1);
-  }
-
-  .neon-border-purple {
-    border-color: hsl(300, 100%, 50%);
-    box-shadow: 0 0 5px rgba(255, 0, 255, 0.3), inset 0 0 5px rgba(255, 0, 255, 0.1);
-  }
-
-  .neon-border-green {
-    border-color: hsl(150, 100%, 50%);
-    box-shadow: 0 0 5px rgba(0, 255, 127, 0.3), inset 0 0 5px rgba(0, 255, 127, 0.1);
-  }
-
-  .neon-glow-cyan {
-    @apply text-cyan-400;
-    text-shadow: 0 0 10px rgba(0, 255, 255, 0.6), 0 0 20px rgba(0, 255, 255, 0.3);
+  /* Neon glow text effects */
+  .neon-glow {
+    color: hsl(var(--primary));
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.3), 0 0 40px rgba(0, 255, 255, 0.1);
   }
 
   .neon-glow-purple {
-    @apply text-fuchsia-400;
-    text-shadow: 0 0 10px rgba(255, 0, 255, 0.6), 0 0 20px rgba(255, 0, 255, 0.3);
+    color: hsl(var(--secondary));
+    text-shadow: 0 0 20px rgba(100, 50, 255, 0.3), 0 0 40px rgba(100, 50, 255, 0.1);
   }
 
-  .gradient-cyan-purple {
-    @apply bg-gradient-to-r from-cyan-500 via-purple-500 to-green-500;
+  /* Gradient backgrounds */
+  .gradient-primary {
+    @apply bg-gradient-to-r from-primary via-accent to-primary;
+  }
+
+  .gradient-secondary {
+    @apply bg-gradient-to-br from-secondary via-accent to-primary;
+  }
+
+  /* Touch animation states */
+  @media (hover: none) and (pointer: coarse) {
+    .touch-active:active {
+      @apply scale-95 brightness-90;
+    }
+  }
+
+  /* Hover states */
+  @media (hover: hover) and (pointer: fine) {
+    .hover-elevate:hover {
+      @apply -translate-y-1 shadow-lg;
+      transition: all 0.2s ease;
+    }
+
+    .hover-glow:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    }
   }
 }
 
 @layer utilities {
+  /* Responsive touch feedback */
+  .active-press {
+    @apply active:scale-95 active:brightness-75;
+    transition: all 0.1s ease;
+  }
+
+  /* Glass morphism utilities */
+  .glass {
+    @apply backdrop-blur-md bg-white/5 border border-white/10;
+  }
+
+  .glass-strong {
+    @apply backdrop-blur-xl bg-white/10 border border-white/20;
+  }
+
+  /* Neon border utilities */
+  .border-neon-cyan {
+    @apply border-primary;
+    box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.1);
+  }
+
+  .border-neon-purple {
+    @apply border-secondary;
+    box-shadow: inset 0 0 10px rgba(100, 50, 255, 0.1);
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent;
+  }
+
+  /* Animation utilities */
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+
+  @keyframes glow {
+    0%, 100% {
+      text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+    }
+    50% {
+      text-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+    }
+  }
+
+  /* Smooth transition utility */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  /* Dark mode only - hide light mode elements */
+  .light {
+    @apply hidden;
+  }
+
   input[type="search"]::-webkit-search-cancel-button {
     @apply hidden;
   }

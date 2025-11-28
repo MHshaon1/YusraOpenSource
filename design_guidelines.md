@@ -1,243 +1,195 @@
-# QUANTUM CUBE - Design Guidelines
+# Yusra AI - Dark Deep Professional Theme
 
-## App Identity
-**Name**: QUANTUM CUBE (Business Cloud)
-**Tagline**: "Alpha Generation Business OS powered by Yusra AI"
-**Theme**: Futuristic dark cyberpunk with neon accents
-**Aesthetic**: High-tech command center with glass morphism and neon glows
+## Design Direction
+**Theme**: Dark deep professional with sophisticated glass morphism effects
+**Aesthetic**: Clean, modern business application with subtle neon accents
+**Primary Focus**: Clarity, usability, and professional appearance
 
 ---
 
-## 🎯 Color Palette
+## Color Palette
 
 ### Core Colors
-| Element | Color | Hex | HSL |
-|---------|-------|-----|-----|
-| Background | Deep Space Blue | `#0A0A1F` | 240° 30% 8% |
-| Cards/Surface | Dark Blue-Purple | — | 240° 25% 13% |
-| Primary (Accent) | Neon Cyan | `#00FFFF` | 180° 100% 50% |
-| Secondary | Neon Purple | `#FF00FF` | 300° 100% 50% |
-| Accent | Neon Green | `#00FF7F` | 150° 100% 50% |
-| Destructive | Bright Red | — | 0° 100% 60% |
-| Text | Bright White | — | 210° 40% 98% |
-| Borders | Dark Gray-Blue | — | 240° 25% 25% |
-| Muted Text | Medium Gray | — | 215° 20% 65% |
+- **Background**: Deep dark blue `hsl(240, 25%, 8%)`
+- **Cards/Surfaces**: Dark blue `hsl(240, 20%, 12%)`
+- **Foreground**: Bright white `hsl(210, 40%, 96%)`
+- **Border**: Subtle blue `hsl(240, 20%, 18%)`
 
-### Chart Colors (5 Neon Variants)
-- Cyan: `#00FFFF`
-- Purple: `#FF00FF`
-- Green: `#00FF7F`
-- Yellow: `#FFFF00`
-- Orange: `#FF9900`
+### Accent Colors
+- **Primary (Cyan)**: `hsl(180, 100%, 50%)` - Main actions, highlights
+- **Secondary (Purple)**: `hsl(270, 60%, 50%)` - Alternative actions
+- **Accent (Teal)**: `hsl(170, 100%, 45%)` - Supporting highlights
+- **Destructive**: `hsl(0, 84%, 60%)` - Danger/delete actions
+
+### Text Colors
+- **Primary Text**: Bright white `hsl(210, 40%, 96%)`
+- **Secondary Text**: Soft gray `hsl(210, 15%, 70%)`
+- **Muted Text**: Subtle gray `hsl(215, 15%, 50%)`
 
 ---
 
-## 🔤 Typography System
+## Typography
 
-### Font Stack
-| Font | Usage | Weights | Source |
-|------|-------|---------|--------|
-| Rajdhani | Headings (h1-h6) | 300, 400, 500, 600, 700 | Google Fonts |
-| Inter | Body text, UI elements | 300, 400, 500, 600, 700 | Google Fonts |
-| JetBrains Mono | Code, data displays | 400, 700 | Google Fonts |
+### Fonts
+- **Headings (H1-H6)**: Rajdhani (300, 400, 500, 600, 700)
+- **Body Text**: Inter (300, 400, 500, 600, 700)
+- **Code/Data**: JetBrains Mono (400, 700)
 
-### Text Rendering
-- Anti-aliased rendering
-- Custom selection styles: cyan glow on text selection
-- H1-H6 use Rajdhani (display font)
-- Body text uses Inter (system font)
+### Hierarchy
+- H1: 48px bold (section titles)
+- H2: 36px bold (subsection titles)
+- H3: 28px semibold (feature titles)
+- Body: 16px regular (default text)
+- Small: 14px regular (supporting text)
+- Caption: 12px regular (labels, hints)
 
 ---
 
-## 🎨 Visual Effects & Styling
+## Visual Effects
 
 ### Glass Morphism
+All major containers use glass effect:
+- Backdrop blur: 12px (xl)
+- Background: Semi-transparent dark card color (20-50% opacity)
+- Border: Subtle white/10% opacity
+- Smooth transitions on all states
 
-**`.glass-panel`**
-- Semi-transparent backdrop blur (md)
-- Border: white/10% opacity
-- Shadow: lg with blue tint
-- Used for: Main panels, containers
+### Hover Effects
+- Scale up slightly (-2% translate Y)
+- Enhanced glow (cyan 0 0 30px at 20% opacity)
+- Increased shadow depth
+- 300ms smooth transition
 
-**`.glass-card`**
-- 40-60% opacity backdrop blur
-- Border: white/5% opacity
-- Hover state:
-  - Border: primary/30% (cyan glow)
-  - Shadow: 0 0 15px rgba(0,255,255,0.1)
+### Neon Accents (Subtle)
+- Cyan glow on primary elements
+- Purple glow on secondary elements
+- Used sparingly for focus and active states
+- Text shadow: `0 0 20px rgba(0, 255, 255, 0.3)`
 
-### Neon Glow Effects
-
-**Text Glows**
-- `.neon-text-cyan`: 0 0 10px rgba(0,255,255,0.5)
-- `.neon-text-purple`: 0 0 10px rgba(255,0,255,0.5)
-- `.neon-text-green`: 0 0 10px rgba(0,255,127,0.5)
-
-**Border Glows**
-- `.neon-border-cyan`: Box-shadow with cyan glow + inset
-- `.neon-border-purple`: Box-shadow with purple glow + inset
-- `.neon-border-green`: Box-shadow with green glow + inset
-
-**Intense Glows**
-- `.neon-glow-cyan`: Strong cyan text shadow with dual-layer glow
-- `.neon-glow-purple`: Strong purple text shadow with dual-layer glow
-
-### Background Gradients
-
-**Body Background**: 3-layer radial gradient
-- Cyan gradient at top-left (180°, 40% opacity)
-- Purple gradient at left (300°, 40% opacity)
-- Green gradient at bottom (150°, 20% opacity)
-- Fixed attachment (doesn't scroll)
-- Base: Deep space blue
+### Gradient Accents
+- Primary-to-accent gradients for CTAs
+- Subtle background gradients (135deg dark blue variants)
+- Linear transitions for smooth appearance
 
 ---
 
-## 🔘 Button Variants
-
-### Button Types
-| Variant | Style | Usage |
-|---------|-------|-------|
-| `default` | Neon cyan bg, dark text, border | Primary actions |
-| `destructive` | Red bg, white text, border | Delete/danger actions |
-| `outline` | Transparent, inherits color, subtle shadow | Secondary actions |
-| `secondary` | Neon purple bg, white text, border | Alternative actions |
-| `ghost` | Transparent, no background | Tertiary/subtle actions |
-| `link` | Text only with underline | Navigation links |
-
-### Button Sizes
-- `sm`: 8px height, extra small text
-- `default`: 9px height (standard)
-- `lg`: 10px height, larger padding
-- `icon`: 9×9px (for icon-only buttons)
-
-### Button Effects
-- Hover elevation animation (smooth 300ms)
-- Active state: scale 0.98
-- Rounded corners: 0.5rem (8px)
-- Icon sizing: 4×4 with no-shrink
-
----
-
-## 🎭 Icon Library
-
-**Icon Set**: Lucide React icons
-**Default Size**: 4×4 pixels (customizable)
-
-### Usage Areas
-- Sidebar navigation
-- Action buttons
-- Status indicators
-- Data visualization
-
----
-
-## 📐 Spacing & Dimensions
-
-| Property | Value |
-|----------|-------|
-| Border Radius | 0.5rem (8px) |
-| Sidebar Width | Full container (responsive) |
-| Default Padding | 4px, 8px, 12px, 16px scale |
-| Gap Spacing | Consistent 12px between elements |
-
----
-
-## 🖥️ Sidebar Design
-
-### Header Section
-- **Gradient Background**: Cyan → Purple → Green blend
-- **Title**: "QUANTUM CUBE" (Rajdhani, bold, 2xl)
-- **Tagline**: "Business Cloud" (tiny, uppercase, cyan color)
-- **Effect**: Neon glow effect on title text
-
-### Navigation Items
-- **Active State**: 
-  - Cyan glow effect
-  - Left border indicator
-  - Background highlight
-  - Smooth 300ms transition
-- **Hover State**: 
-  - Accent green glow
-  - Enhanced shadow
-- **Layout**: Icon + text with 12px gap
-
-### User Profile Card (Bottom)
-- **Avatar**: Circular with gradient (purple → cyan)
-- **Name Display**: Bold, truncated text
-- **Role Badge**: Cyan outline, semi-transparent background
-- **Layout**: Flexbox with gap spacing
-
----
-
-## 📱 Responsive Behavior
+## Responsive Design
 
 ### Breakpoints
-- **Desktop** (1024px+): Full sidebar + multi-column layouts
-- **Tablet** (768px-1023px): Collapsible sidebar, 2-column grids become single column
-- **Mobile** (<768px): Bottom navigation bar, full-width components
+- **Mobile**: 0-640px (full-width, stacked layouts)
+- **Tablet**: 641-1024px (2-column grids, adjusted spacing)
+- **Desktop**: 1025px+ (multi-column layouts, full sidebar)
+
+### Touch Interactions
+- Active state: `scale-95` with brightness reduction
+- Smooth 100ms transitions
+- Larger touch targets (44px minimum)
+- No hover effects on touch devices
+
+### Layout Patterns
+- Sidebar: Responsive collapse on mobile
+- Grids: Single column on mobile, 2+ on desktop
+- Spacing: Scaled padding/gaps for device size
+- Floating elements: Fixed positioning preserved
+
+---
+
+## Components
+
+### Buttons
+- **Primary**: Cyan background with dark text
+- **Secondary**: Purple background with dark text
+- **Outline**: Transparent border with text color
+- **Ghost**: Transparent, subtle hover effect
+- **Sizes**: sm (8px), default (9px), lg (10px), icon (9×9px)
+- **Effects**: Active press animation, hover elevation
+
+### Cards
+- Glass morphism background
+- Subtle border (white/5-10%)
+- Enhanced hover state with increased blur
+- Rounded corners: 8px
+
+### Forms
+- Dark input backgrounds
+- Cyan focus ring
+- Label above input pattern
+- Error states in red
+- Success states in green
+
+### Navigation
+- Sidebar with responsive collapse
+- Active indicator: left border + highlight
+- Hover: subtle elevation effect
+- Current page: cyan glow
+
+---
+
+## Animation & Interaction
+
+### Transitions
+- Default duration: 300ms
+- Easing: ease-in-out
+- Scale animations: 200ms
+- Color changes: 300ms
 
 ### Animations
-- **Library**: Framer Motion
-- **Duration**: 300ms standard
-- **Easing**: ease-in-out
-- Effects: Hover elevations, slide animations, fade-ins
+- Fade in/out: 300ms
+- Slide animations: 300ms
+- Glow pulse: 2s infinite
+- Loading spinner: continuous
 
----
-
-## 🔧 Components & Interactions
-
-### UI Framework
-- **Base Components**: Radix UI (accessible, unstyled)
-  - Dialog/Modal
-  - Dropdown menus
-  - Tooltips
-  - Tabs
-  - Forms
-  - Scroll areas
-
-### Notifications
-- **Toast Notifications**: Sonner library
-- **Position**: Top-right
-- **Auto-dismiss**: Default enabled
-- **Colors**: Use semantic colors (success, error, warning)
-
----
-
-## ✨ Overall Aesthetic
-
-**Style**: Futuristic Cyberpunk + Glass Morphism
-**Mood**: Professional yet cutting-edge, high-tech command center
-**Target**: Modern business SaaS with tech appeal
-**Key Visuals**:
-- Neon glows in cyan, purple, and green
-- Deep blue background with subtle radial gradients
-- Bright cyan and purple accents
-- Smooth glass surfaces with backdrop blur
-- Minimal shadows for clean, modern look
-
----
-
-## 🎯 Design System Rules
-
-1. **Always use semantic color names** (primary, secondary, accent, destructive)
-2. **Glass morphism on all containers** - blend the background into the surfaces
-3. **Neon glows on interactive elements** - hover and focus states should glow
-4. **Rajdhani for headings** - maintain visual hierarchy with display font
-5. **Inter for body text** - ensure readability with clean sans-serif
-6. **Fixed radial gradient background** - always present, never scrolls
-7. **Dark theme only** - no light mode variants
-8. **High contrast** - white text on dark backgrounds guaranteed
-9. **Smooth transitions** - all interactions 200-300ms duration
-10. **Consistency** - reuse `.glass-panel`, `.neon-text-*`, `.neon-border-*` classes
+### Touch Feedback
+- Active state: immediate visual feedback
+- Press animation: 95% scale
+- Release: smooth return to normal
+- No delay on touch devices
 
 ---
 
 ## Accessibility
 
-- Focus indicators on all interactive elements (cyan glow)
-- ARIA labels for icon-only buttons
-- Keyboard shortcuts for common actions
-- High contrast text ratios (guaranteed by neon colors)
-- Color-blind friendly: Use shapes/icons in addition to color
-- Screen reader support via Radix UI semantics
+- **Focus Indicators**: Cyan glow ring
+- **Contrast**: Minimum 4.5:1 on all text
+- **Keyboard Navigation**: Full support with visible indicators
+- **ARIA Labels**: All icon buttons labeled
+- **Screen Readers**: Semantic HTML with proper roles
+- **Touch**: 44px minimum target size
+- **Color**: Not sole indicator - use icons and text
+
+---
+
+## Implementation Rules
+
+1. **Always use semantic color variables** - Don't hardcode colors
+2. **Glass morphism on all containers** - Creates visual consistency
+3. **Subtle effects only** - No overwhelming animations
+4. **Dark theme only** - One consistent appearance
+5. **Responsive by default** - Mobile-first approach
+6. **Smooth transitions** - 200-300ms on all interactions
+7. **High contrast** - Ensure readability always
+8. **Consistent spacing** - Use 4px grid system
+9. **Touch-friendly** - Test on mobile devices
+10. **Performance-first** - Minimize repaints and reflows
+
+---
+
+## Do's and Don'ts
+
+### Do:
+- Use glass panels for major sections
+- Apply subtle glows on interactive elements
+- Implement smooth hover transitions
+- Ensure responsive layouts
+- Use semantic HTML
+- Test on multiple devices
+- Maintain dark theme consistency
+
+### Don't:
+- Use bright neon colors (cyan only for accents)
+- Create jarring animations
+- Forget accessibility requirements
+- Hard-code color values
+- Skip mobile optimization
+- Add unnecessary visual effects
+- Use light backgrounds or light mode
