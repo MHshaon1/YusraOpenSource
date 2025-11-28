@@ -104,9 +104,10 @@ export default function Landing() {
             <div className="max-w-4xl mx-auto text-center">
               <div className="mb-4">
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-2">
-                  Quantum Glass Business Cloud
+                  Yusra
                 </h1>
-                <p className="text-2xl md:text-3xl text-primary font-semibold">Alpha Generation</p>
+                <p className="text-xl md:text-2xl text-primary font-semibold mb-2">The EAY Engineering AI</p>
+                <p className="text-lg text-accent font-semibold">Beyond Imagination</p>
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
                 <Shield className="h-3.5 w-3.5" />

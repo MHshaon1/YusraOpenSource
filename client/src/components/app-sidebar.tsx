@@ -69,8 +69,8 @@ export function AppSidebar() {
               <Sparkles className="h-4 w-4 text-white" />
             </div>
             <div>
-              <span className="font-semibold text-sm" data-testid="text-sidebar-logo">Quantum Glass</span>
-              <p className="text-xs text-primary">Business Cloud</p>
+              <span className="font-semibold text-sm" data-testid="text-sidebar-logo">Yusra</span>
+              <p className="text-xs text-primary">The EAY Engineering AI</p>
             </div>
           </div>
         </Link>

@@ -99,21 +99,81 @@ export default function Chat() {
     }
   };
 
-  const toggleRecording = () => {
+  const toggleRecording = async () => {
     if (isRecording) {
       setIsRecording(false);
       setVoiceStatus("idle");
       toast({
         title: "Voice Recording Stopped",
-        description: "Voice input requires local AI models to be running.",
+        description: "Recording saved. Transcribing...",
       });
     } else {
-      setIsRecording(true);
-      setVoiceStatus("listening");
-      toast({
-        title: "Voice Recording Started",
-        description: "Speak your message. Voice processing requires Whisper.cpp.",
-      });
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        setIsRecording(true);
+        setVoiceStatus("listening");
+        toast({
+          title: "Voice Recording Active",
+          description: "Speaking... Click again to stop.",
+        });
+        
+        // Store stream for recording
+        const mediaRecorder = new MediaRecorder(stream);
+        const audioChunks: BlobPart[] = [];
+        
+        mediaRecorder.ondataavailable = (event) => {
+          audioChunks.push(event.data);
+        };
+        
+        mediaRecorder.onstop = async () => {
+          stream.getTracks().forEach(track => track.stop());
+          const audioBlob = new Blob(audioChunks, { type: "audio/wav" });
+          const formData = new FormData();
+          formData.append("audio", audioBlob);
+          formData.append("language", language);
+          
+          try {
+            setVoiceStatus("thinking");
+            const response = await fetch("/api/yusra/transcribe", {
+              method: "POST",
+              body: formData,
+            });
+            const data = await response.json();
+            if (data.text) {
+              setInput(data.text);
+              toast({
+                title: "Transcription Complete",
+                description: data.text.substring(0, 50) + "...",
+              });
+            }
+          } catch (error) {
+            toast({
+              title: "Transcription Failed",
+              description: "Voice processing requires Whisper.cpp to be running locally.",
+              variant: "destructive",
+            });
+          }
+          setVoiceStatus("idle");
+        };
+        
+        mediaRecorder.start();
+        (window as any).currentMediaRecorder = mediaRecorder;
+      } catch (error) {
+        toast({
+          title: "Microphone Access Denied",
+          description: "Please allow microphone access to use voice input.",
+          variant: "destructive",
+        });
+        setIsRecording(false);
+        setVoiceStatus("idle");
+      }
+    }
+  };
+  
+  const stopRecording = () => {
+    if ((window as any).currentMediaRecorder) {
+      (window as any).currentMediaRecorder.stop();
+      setIsRecording(false);
     }
   };
 
@@ -121,7 +181,7 @@ export default function Chat() {
     <div className="flex flex-col h-full">
       <div className="flex items-center justify-between p-4 border-b bg-background/80 backdrop-blur-sm">
         <div className="flex items-center gap-4">
-          <h1 className="font-semibold text-lg" data-testid="text-chat-title">Chat with Yusra</h1>
+          <h1 className="font-semibold text-lg" data-testid="text-chat-title">Yusra - The EAY Engineering AI</h1>
           <StatusIndicator status={voiceStatus} />
         </div>
         <div className="flex items-center gap-2">
@@ -223,7 +283,7 @@ export default function Chat() {
               variant={isRecording ? "destructive" : "outline"}
               size="icon"
               className="flex-shrink-0 h-10 w-10 rounded-full"
-              onClick={toggleRecording}
+              onClick={isRecording ? stopRecording : toggleRecording}
               data-testid="button-voice-input"
             >
               {isRecording ? (
