@@ -22,10 +22,10 @@ const cashFlowData = [
 ];
 
 const dynamicsData = [
-  { year: "2020", "Ad (ieMa)": 400, Eness: 240, Appro: 221, Electaro: 229 },
-  { year: "2021", "Ad (ieMa)": 300, Eness: 221, Appro: 229, Electaro: 200 },
-  { year: "2021", "Ad (ieMa)": 420, Eness: 210, Appro: 120, Electaro: 229 },
-  { year: "2022", "Ad (ieMa)": 500, Eness: 290, Appro: 200, Electaro: 221 },
+  { year: "2020", Growth: 400, Revenue: 240, Retention: 221, Engagement: 229 },
+  { year: "2021", Growth: 300, Revenue: 221, Retention: 229, Engagement: 200 },
+  { year: "2022", Growth: 420, Revenue: 210, Retention: 120, Engagement: 229 },
+  { year: "2023", Growth: 500, Revenue: 290, Retention: 200, Engagement: 221 },
 ];
 
 const financeData = [
@@ -40,9 +40,9 @@ const COLORS = ["hsl(180, 100%, 50%)", "hsl(35, 100%, 50%)", "hsl(55, 100%, 55%)
 
 export default function Dashboard() {
   const metrics = [
-    { label: "Total Income", value: "$18,678", change: "+11C.C5", trend: "up" },
+    { label: "Total Income", value: "$18,678", change: "+11.5%", trend: "up" },
     { label: "Total Expenses", value: "$16,032", change: "-35%", trend: "down" },
-    { label: "Total Worth", value: "$3", change: "+100%", trend: "up" },
+    { label: "Total Worth", value: "$2,646", change: "+100%", trend: "up" },
     { label: "Savings", value: "$3", change: "+50%", trend: "up" },
   ];
 
@@ -64,8 +64,8 @@ export default function Dashboard() {
           </div>
         </div>
         <div className="text-right">
-          <p className="text-sm text-muted-foreground">Tile Netegtlar</p>
-          <p className="text-lg font-semibold text-primary">?</p>
+          <p className="text-sm text-muted-foreground">Financial Overview</p>
+          <p className="text-lg font-semibold text-primary">Q4 2025</p>
         </div>
       </div>
 

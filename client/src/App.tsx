@@ -14,8 +14,23 @@ import Planning from "@/pages/planning";
 import Analysis from "@/pages/analysis";
 import History from "@/pages/history";
 import Settings from "@/pages/settings";
+import Admin from "@/pages/admin";
+import { useEffect, useState } from "react";
 
 function Router() {
+  const [adminAccess, setAdminAccess] = useState(false);
+
+  useEffect(() => {
+    const handleKeyPress = (e: KeyboardEvent) => {
+      if (e.ctrlKey && e.shiftKey && e.key === "A") {
+        setAdminAccess(!adminAccess);
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyPress);
+    return () => window.removeEventListener("keydown", handleKeyPress);
+  }, [adminAccess]);
+
   return (
     <Switch>
       <Route path="/" component={Landing} />
@@ -25,6 +40,7 @@ function Router() {
       <Route path="/analysis" component={Analysis} />
       <Route path="/history" component={History} />
       <Route path="/settings" component={Settings} />
+      {adminAccess && <Route path="/admin" component={Admin} />}
       <Route component={NotFound} />
     </Switch>
   );
