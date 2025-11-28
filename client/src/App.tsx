@@ -8,6 +8,7 @@ import { SidebarProvider, SidebarTrigger, SidebarInset } from "@/components/ui/s
 import { AppSidebar } from "@/components/app-sidebar";
 import NotFound from "@/pages/not-found";
 import Landing from "@/pages/landing";
+import Dashboard from "@/pages/dashboard";
 import Chat from "@/pages/chat";
 import Planning from "@/pages/planning";
 import Analysis from "@/pages/analysis";
@@ -18,6 +19,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Landing} />
+      <Route path="/dashboard" component={Dashboard} />
       <Route path="/chat" component={Chat} />
       <Route path="/planning" component={Planning} />
       <Route path="/analysis" component={Analysis} />

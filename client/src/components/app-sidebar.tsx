@@ -31,6 +31,11 @@ const menuItems = [
     icon: Home,
   },
   {
+    title: "Dashboard",
+    url: "/dashboard",
+    icon: BarChart3,
+  },
+  {
     title: "Chat",
     url: "/chat",
     icon: MessageSquare,
