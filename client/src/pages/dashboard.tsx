@@ -1,4 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import logoUrl from "@assets/1764190833546_export_canvas_1764321391697.jpeg";
 import { BarChart, Bar, LineChart, Line, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, ComposedChart, Area, AreaChart } from "recharts";
 import { TrendingUp, TrendingDown, Activity, Zap, Target, AlertCircle } from "lucide-react";
 
@@ -55,9 +56,12 @@ export default function Dashboard() {
   return (
     <div className="flex flex-col h-full gap-6 p-6 overflow-auto">
       <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-3xl font-bold">Alpha Business Portal</h1>
-          <p className="text-muted-foreground text-sm">Real-time analytics and insights</p>
+        <div className="flex items-center gap-4">
+          <img src={logoUrl} alt="Yusra AI" className="h-16 w-16 rounded-lg object-cover" />
+          <div>
+            <h1 className="text-3xl font-bold">Yusra AI Dashboard</h1>
+            <p className="text-muted-foreground text-sm">Real-time analytics and insights</p>
+          </div>
         </div>
         <div className="text-right">
           <p className="text-sm text-muted-foreground">Tile Netegtlar</p>

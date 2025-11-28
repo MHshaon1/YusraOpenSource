@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ThemeToggle } from "@/components/theme-toggle";
+import logoUrl from "@assets/1764190833546_export_canvas_1764321391697.jpeg";
 import {
   Mic,
   Brain,
@@ -78,15 +79,15 @@ export default function Landing() {
     <div className="min-h-screen bg-background">
       <header className="fixed top-0 left-0 right-0 z-50 border-b bg-background/80 backdrop-blur-lg">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-blue-600 flex items-center justify-center">
-              <Sparkles className="h-4 w-4 text-white" />
+          <Link href="/">
+            <div className="flex items-center gap-2 hover-elevate rounded-lg p-1 -m-1 cursor-pointer">
+              <img src={logoUrl} alt="Yusra AI" className="h-10 w-10 rounded-lg object-cover" />
+              <div className="hidden sm:block">
+                <span className="font-semibold text-lg">Yusra AI</span>
+                <p className="text-xs text-primary">The EAY Engineering AI</p>
+              </div>
             </div>
-            <div>
-              <span className="font-semibold text-lg">Yusra</span>
-              <p className="text-xs text-primary">The EAY Engineering AI</p>
-            </div>
-          </div>
+          </Link>
           <div className="flex items-center gap-2">
             <ThemeToggle />
             <Link href="/chat">

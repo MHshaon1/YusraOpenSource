@@ -1,4 +1,5 @@
 import { Link, useLocation } from "wouter";
+import logoUrl from "@assets/1764190833546_export_canvas_1764321391697.jpeg";
 import {
   Sidebar,
   SidebarContent,
@@ -70,12 +71,10 @@ export function AppSidebar() {
       <SidebarHeader className="border-b p-4">
         <Link href="/">
           <div className="flex items-center gap-2 hover-elevate rounded-lg p-1 -m-1 cursor-pointer">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-blue-600 flex items-center justify-center">
-              <Sparkles className="h-4 w-4 text-white" />
-            </div>
+            <img src={logoUrl} alt="Yusra AI" className="h-10 w-10 rounded-lg object-cover flex-shrink-0" />
             <div>
-              <span className="font-semibold text-sm" data-testid="text-sidebar-logo">Yusra</span>
-              <p className="text-xs text-primary">The EAY Engineering AI</p>
+              <span className="font-semibold text-sm" data-testid="text-sidebar-logo">Yusra AI</span>
+              <p className="text-xs text-primary">The EAY Engineering</p>
             </div>
           </div>
         </Link>
