@@ -1,21 +1,41 @@
-# Yusra AI - Design Guidelines
+# Alpha Business Portal - Design Guidelines
 
 ## Design Approach
-**System-Based Approach** drawing inspiration from Linear's typography hierarchy, Material Design's structured layouts, and Notion's content organization. This is a utility-focused business productivity tool requiring clarity, efficiency, and professional polish.
+Professional enterprise-grade analytics dashboard with a sophisticated dark theme optimized for business intelligence, financial analysis, and strategic planning. Uses a high-contrast color system for clear data visualization and status indicators.
 
 ## Core Design Principles
-1. **Clarity First**: Information hierarchy that guides users through complex AI interactions
-2. **Professional Polish**: Enterprise-grade appearance that builds trust
-3. **Responsive Feedback**: Clear visual states for AI processing, voice recording, and streaming responses
-4. **Spatial Organization**: Distinct zones for input, conversation, and analysis outputs
+1. **Data Clarity**: Information hierarchy optimized for analytical insights and business metrics
+2. **Professional Authority**: Enterprise-grade appearance for business stakeholders
+3. **Visual Status Encoding**: Colors convey business meaning (growth, decline, alerts)
+4. **Spatial Organization**: Clear separation between data visualization, controls, and insights
+
+---
+
+## Color System
+
+### Backgrounds & Base Layers
+- **Main Background**: `#1B1F2B` (hsl(220, 12%, 15%))
+- **Sidebar Background**: `#2A2F3D` (hsl(220, 10%, 20%))
+- **Card Backgrounds**: `#2E3440` (hsl(210, 8%, 21%))
+
+### Status & Semantic Colors
+- **Positive/Growth**: `#32CD32` (Lime Green), `#00B894` (Teal)
+- **Alert/Decline**: `#FF6B6B` (Red), `#FF4500` (Orange-Red), `#DC143C` (Crimson)
+- **Neutral/Progress**: `#8A2BE2` (Blue-Violet), `#FF00FF` (Magenta), `#DA70D6` (Orchid)
+- **Highlights/Actions**: `#00CED1` (Dark Turquoise), `#00FFFF` (Cyan), `#87CEEB` (Sky Blue)
+
+### Typography
+- **Primary Text**: `#FFFFFF` (White) - Main content
+- **Secondary Text**: `#D3D3D3` (Light Gray) - Supporting information
+- **Tertiary/Dividers**: `#708090` (Slate Gray) - Borders and separators
 
 ---
 
 ## Typography System
 
-**Font Families** (via Google Fonts CDN):
+**Font Families**:
 - Primary: Inter (400, 500, 600, 700) - UI elements, body text
-- Monospace: JetBrains Mono (400, 500) - Code snippets, technical data
+- Monospace: JetBrains Mono (400, 500) - Data values, technical information
 
 **Hierarchy**:
 - Hero Heading: text-5xl font-bold (48px)
@@ -37,128 +57,90 @@
 **Grid System**:
 - Main layout: Two-column split (sidebar + content area)
 - Dashboard cards: 2-3 column grid on desktop (grid-cols-1 md:grid-cols-2 lg:grid-cols-3)
-- Feature sections: Single column with max-w-4xl centering
+- Analytics sections: Single column with max-w-6xl width
 
 ---
 
 ## Component Library
 
 ### Navigation
-- **Top Navigation Bar**: Fixed header with logo, language selector, user profile
-- **Sidebar**: Collapsible navigation (240px width) with icons + labels
-  - Sections: Chat, Strategic Planning, Data Analysis, Voice Settings, History
+- **Sidebar**: Dark background with icon + label navigation
+  - Current item: Highlighted with cyan/turquoise color
+  - Hover state: Subtle elevation
+  - Active indicator: Left border in accent color
 
-### Voice Chat Interface
-- **Main Chat Container**: Central conversation area with message bubbles
-  - User messages: Right-aligned
-  - AI messages: Left-aligned with avatar/icon
-- **Voice Input Visualizer**: Waveform animation during recording (center-bottom)
-- **Microphone Button**: Large circular FAB (floating action button) with pulse animation during listening
-- **Status Indicators**: Subtle chips showing "Thinking...", "Speaking...", "Listening..."
+### Analytics Dashboards
+- **Metric Cards**: Display KPIs with indicators
+  - Growth arrows in lime green (`#32CD32`)
+  - Decline arrows in crimson (`#DC143C`)
+  - Percentage values with color coding
+- **Chart Areas**: Visualization zones with multiple data series
+  - Use chart color palette for different data dimensions
+  - Legend indicators match data line colors
 
-### Strategic Planning Module
-- **Form Section**: Multi-step wizard for input collection
-  - Goal input field
-  - Industry selector dropdown
-  - Timeframe picker
-- **Generated Plan Display**: Structured document layout
-  - Collapsible sections (Executive Summary, Market Analysis, etc.)
-  - Print/Export button in header
-  - Progress indicator for generation
-
-### Business Analysis Dashboard
-- **Data Input Panel**: Textarea or file upload zone
-- **Analysis Type Selector**: Segmented control (Financial, Trend, Risk, Opportunity)
-- **Results Display**: Card-based layout
-  - Key Insights card
-  - Trends & Patterns visualization area
-  - Actionable Recommendations list
-  - Next Steps checklist
-
-### Conversation History
-- **Timeline View**: Chronological list of past conversations
-- **Search Bar**: Full-text search with filters (date, language, type)
-- **Conversation Cards**: Preview with timestamp, first message, language badge
+### Business Analysis Display
+- **Key Metrics Grid**: Cards showing financial/operational KPIs
+- **Status Indicators**: Green for positive, red for alerts
+- **Data Tables**: High contrast text on dark backgrounds
+- **Summary Panels**: Collapsible sections for detailed analysis
 
 ### Forms & Inputs
 - **Text Input**: Rounded corners (rounded-lg), focus ring, label above
-- **Text Area**: Auto-expanding for long content
-- **Dropdowns**: Custom styled with chevron icon
-- **Voice Button States**: Idle, Recording (pulse), Processing (spinner), Error (shake)
+- **Buttons**: 
+  - Primary (Action): Cyan/Turquoise (`#00CED1`)
+  - Danger/Alert: Crimson (`#DC143C`)
+  - Secondary: Slate Gray (`#708090`)
 
 ### Feedback Elements
-- **Loading States**: Skeleton screens for content areas, spinner for short waits
+- **Success Messages**: Lime Green (`#32CD32`)
+- **Error/Alert**: Red (`#FF6B6B`) or Crimson (`#DC143C`)
+- **Info/Processing**: Slate Gray (`#708090`)
 - **Toast Notifications**: Top-right positioned, auto-dismiss
-- **Error Messages**: Inline validation under inputs, alert banners for critical errors
-
----
-
-## Images
-
-**Hero Section Image**: 
-- Abstract AI/technology visualization showing neural network or voice waveforms
-- Position: Full-width background with gradient overlay
-- Dimensions: 1920x800px recommended
-- Treatment: Subtle blur or 40% opacity overlay for text readability
-
-**Feature Icons**:
-- Microphone icon for voice features
-- Brain/lightbulb for strategic planning
-- Chart/graph for data analysis
-- Globe for multilingual support
-- Place in feature grid sections
-
-**Dashboard Placeholder Graphics**:
-- Empty state illustrations for no conversation history
-- Data visualization placeholders (charts/graphs)
 
 ---
 
 ## Page-Specific Layouts
 
-### Landing/Home Page
-1. **Hero Section** (60vh): Large background image with centered heading "Your Intelligent Business Assistant", subheading explaining core value, primary CTA "Start Voice Chat"
-2. **Features Grid** (3 columns): Voice Interaction, Strategic Planning, Data Analysis cards with icons
-3. **How It Works** (3 steps): Timeline layout showing voice input → AI processing → insights delivery
-4. **Language Support**: Showcasing English, Arabic, Bengali with flags/text samples
-5. **Privacy Promise**: Highlight 100% offline, zero-cost, complete privacy
-6. **CTA Section**: "Get Started Free" with secondary "View Documentation" link
-
 ### Chat Interface Page
-- **Left Sidebar** (20% width): Conversation history list
-- **Center Panel** (60% width): Chat messages with voice visualizer at bottom
-- **Right Sidebar** (20% width): Conversation settings, language toggle, voice speed controls
+- **Left Sidebar** (20% width): Conversation history
+- **Center Panel** (60% width): Chat messages with status indicators
+- **Right Sidebar** (20% width): Settings and conversation metadata
 
 ### Strategic Planning Page
 - **Input Form** (left 40%): Wizard-style inputs
-- **Preview/Output** (right 60%): Real-time generated plan with sections
+- **Preview/Output** (right 60%): Real-time generated plan with visual progress
 
 ### Analysis Dashboard
 - **Top Bar**: Analysis type selector tabs
 - **Input Section** (top 30%): Data entry area
-- **Results Grid** (bottom 70%): 2-column layout for insights and recommendations
+- **Results Grid** (bottom 70%): Multi-column layout for insights and recommendations
 
 ---
 
-## Accessibility
-- Focus indicators on all interactive elements
-- ARIA labels for icon-only buttons
-- Keyboard shortcuts for voice activation (spacebar to talk)
-- High contrast text ratios (4.5:1 minimum)
-- Voice feedback option for screen reader users
+## Visual Polish
+- **Glassmorphism**: Subtle backdrop-blur effects on overlays
+- **Shadows**: Minimal use (shadow-sm to shadow-md) for depth
+- **Borders**: Subtle divider lines in slate gray (`#708090`)
+- **Rounded Corners**: rounded-lg for cards, rounded-full for buttons
+- **Transitions**: Smooth duration-200 on interactive elements
+- **Color Contrast**: White text on dark backgrounds for maximum readability
+
+---
+
+## Dark Mode
+Application operates exclusively in dark mode with the color palette defined above. All text colors are light (white/gray) for optimal contrast on dark backgrounds.
 
 ---
 
 ## Responsive Behavior
 - **Desktop** (1024px+): Full sidebar + multi-column layouts
 - **Tablet** (768px-1023px): Collapsible sidebar, 2-column grids become single column
-- **Mobile** (<768px): Bottom navigation bar, full-width components, floating voice button
+- **Mobile** (<768px): Bottom navigation bar, full-width components
 
 ---
 
-## Visual Polish
-- Glassmorphism effect on overlays (backdrop-blur-lg with semi-transparent backgrounds)
-- Subtle shadows for depth (shadow-sm to shadow-lg)
-- Rounded corners throughout (rounded-lg for cards, rounded-full for buttons)
-- Smooth transitions (transition-all duration-200) on interactive elements
-- Gradient accents for primary CTAs
+## Accessibility
+- Focus indicators on all interactive elements
+- ARIA labels for icon-only buttons
+- High contrast text ratios (4.5:1 minimum) maintained across color palette
+- Color-blind friendly: Use shapes/icons in addition to color for status indicators
