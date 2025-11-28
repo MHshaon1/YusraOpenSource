@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import logoUrl from "@assets/1764190833546_export_canvas_1764321391697.jpeg";
+import logoUrl from "@assets/Picsart_25-11-28_12-24-41-071_1764321941877.png";
 import { BarChart, Bar, LineChart, Line, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, ComposedChart, Area, AreaChart } from "recharts";
 import { TrendingUp, TrendingDown, Activity, Zap, Target, AlertCircle } from "lucide-react";
 
