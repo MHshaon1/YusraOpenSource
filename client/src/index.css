@@ -12,11 +12,11 @@
   --elevate-2: rgba(255,255,255, .09);
   
   /* Base Colors - Dark Theme */
-  --background: 220 12% 15%;
-  --foreground: 0 0% 100%;
-  --border: 210 13% 44%;
-  --card: 210 8% 21%;
-  --card-foreground: 0 0% 100%;
+  --background: 186.25deg 88.89% 10.59%;
+  --foreground: 36.18deg 90.87% 42.94%;
+  --border: 264.69deg 70.85% 51.57%;
+  --card: 181.36deg 88% 19.61%;
+  --card-foreground: 131.01deg 83.81% 48.43%;
   --card-border: 220 13% 25%;
   
   /* Sidebar */
@@ -26,10 +26,10 @@
   
   /* Primary Colors - Cyan/Turquoise for Primary Actions */
   --primary: 180 100% 40%;
-  --primary-foreground: 220 12% 15%;
+  --primary-foreground: 42.94deg 92.73% 43.14%;
   
   /* Secondary Colors - Slate Gray for Secondary Actions */
-  --secondary: 210 13% 44%;
+  --secondary: 211.29deg 83.59% 38.24%;
   --secondary-foreground: 0 0% 100%;
   
   /* Accent Colors - Bright Cyan for Highlights */
@@ -41,14 +41,14 @@
   --destructive-foreground: 220 12% 15%;
   
   /* Muted - For secondary text */
-  --muted: 210 13% 44%;
-  --muted-foreground: 0 0% 83%;
+  --muted: 226.53deg 83.05% 11.57%;
+  --muted-foreground: 0deg 0% 100%;
   
   /* Input */
-  --input: 220 10% 25%;
+  --input: 101.9deg 93.55% 51.37%;
   
   /* Ring/Focus */
-  --ring: 180 100% 40%;
+  --ring: 180deg 86.99% 24.12%;
   
   /* Chart Colors */
   --chart-1: 120 61% 50%;
@@ -65,13 +65,13 @@
   --sidebar-ring: 180 100% 40%;
   
   /* Popover */
-  --popover: 210 8% 21%;
-  --popover-foreground: 0 0% 100%;
+  --popover: 196.14deg 81.92% 34.71%;
+  --popover-foreground: 119.03deg 86.85% 41.76%;
   --popover-border: 220 13% 25%;
   
   /* Fonts */
-  --font-sans: Inter, sans-serif;
-  --font-serif: Georgia, serif;
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-serif: 'Ubuntu Mono', monospace;
   --font-mono: JetBrains Mono, monospace;
   
   /* Radius */
